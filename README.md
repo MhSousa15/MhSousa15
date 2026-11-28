@@ -1,17 +1,10 @@
 <div align="center">
 
-# Olá, eu sou o Márcio Henrique 👋
-
-<a href="https://github.com/MhSousa15">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3178C6&center=true&vCenter=true&width=620&lines=Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o+%40+UEMA;JavaScript+%26+TypeScript;React+%C2%B7+Vite+%C2%B7+Node.js" alt="Estudante de Engenharia da Computação · JavaScript & TypeScript · React · Vite · Node.js" />
-</a>
-
-</div>
-
-## 🧑‍💻 Sobre mim
+# Olá, eu sou o Márcio Sousa
+## Sobre mim
 
 - 🎓 Estudante de Engenharia da Computação na **UEMA** e técnico em Eletrotécnica pelo **IFMA**
-- 🔬 Integrante do **LAPS/UEMA** (Laboratório de Aquisição e Processamento de Sinais), na parte de software
+- 🔬 Integrante do **LAPS/UEMA** (Laboratório de Aquisição e Processamento de Sinais) na parte de software e hardware (sensores como ESP32 e LoRa)
 - 💻 Desenvolvo landing pages, sites institucionais e dashboards
 - 📊 Trabalho com relatórios e análise de dados para empresas de transporte
 - 🌱 Estudando agora: Express, Prisma, PostgreSQL e Docker
@@ -24,17 +17,15 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=fff)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff)
 
 **Estudando agora**
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=fff)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=fff)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=fff)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff)
 
-<sub>Também já usei: Python · HTML · CSS · Git</sub>
+<sub>Também já usei: Python · Git</sub>
 
 **Idiomas**
 
