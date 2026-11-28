@@ -60,14 +60,3 @@
 | **Controle Financeiro** | Dashboard de finanças pessoais com KPIs, gráficos e transações | React · TypeScript · Recharts |
 | **Controle remoto de Smart TV** *(em andamento)* | App que controla a TV pelo celular, com pareamento por QR Code | React · TypeScript · Vite · Supabase |
 | **ML para leishmaniose canina** | Classificação com MLP e Stacking em pesquisa científica | Python · Machine Learning |
-
----
-
-## Estatísticas
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MhSousa15&show_icons=true&count_private=true&hide_border=true&locale=pt-br&theme=transparent&title_color=3178C6&icon_color=F7DF1E&text_color=7D8590" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhSousa15&layout=compact&hide_border=true&locale=pt-br&theme=transparent&title_color=3178C6&text_color=7D8590" alt="Linguagens mais usadas" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=MhSousa15&locale=pt_BR&hide_border=true&background=00000000&ring=3178C6&fire=F7DF1E&currStreakNum=3178C6&currStreakLabel=3178C6&sideNums=7D8590&sideLabels=7D8590&dates=7D8590&stroke=7D8590" alt="Sequência de contribuições" />
-</div>
