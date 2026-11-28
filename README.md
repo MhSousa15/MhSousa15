@@ -58,5 +58,4 @@
 | Projeto | Descrição | Stack |
 |---|---|---|
 | **Controle Financeiro** | Dashboard de finanças pessoais com KPIs, gráficos e transações | React · TypeScript · Recharts |
-| **Controle remoto de Smart TV** *(em andamento)* | App que controla a TV pelo celular, com pareamento por QR Code | React · TypeScript · Vite · Supabase |
 | **ML para leishmaniose canina** | Classificação com MLP e Stacking em pesquisa científica | Python · Machine Learning |
