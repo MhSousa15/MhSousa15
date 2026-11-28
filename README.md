@@ -11,5 +11,5 @@ Sou estudante de Engenharia da Computação e desenvolvo aplicações web com **
 ## 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vite" alt="TypeScript, JavaScript, React, Vite" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,vite" alt="TypeScript, JavaScript, React, Next.js, Node.js, Vite" />
 </p>
