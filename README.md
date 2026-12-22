@@ -21,35 +21,12 @@
 
 ## Tecnologias
 
-<table>
-  <tr>
-    <td><b>Uso no dia a dia</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff" alt="Git" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Estudando agora</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=fff" alt="Express" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=fff" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff" alt="Docker" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Idiomas</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/🇧🇷_Português-Nativo-3178C6?style=flat-square" alt="Português (nativo)" />
-      <img src="https://img.shields.io/badge/🇺🇸_Inglês-3178C6?style=flat-square" alt="Inglês" />
-    </td>
-  </tr>
-</table>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,java,spring,postgres,docker,git,python&perline=11" alt="Ícones: JavaScript, TypeScript, React, Node.js, Express, Java, Spring Boot, PostgreSQL, Docker, Git e Python" />
 
-<sub>Também já usei: Python</sub>
+**Front-end:** `JavaScript` · `TypeScript` · `React`<br>
+**Back-end:** `Node.js` · `Express` · `Java` · `Spring Boot` · `Python`<br>
+**Banco e ferramentas:** `PostgreSQL` · `Docker` · `Git`<br>
+**Idiomas:** `Português (nativo)` · `Inglês`
 
 ---
 
