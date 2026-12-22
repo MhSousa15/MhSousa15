@@ -13,8 +13,8 @@
 
 - 🎓 Estudante de Engenharia da Computação na **UEMA** e técnico em Eletrotécnica pelo **IFMA**
 - 🔬 Integrante do **LAPS/UEMA** (Laboratório de Aquisição e Processamento de Sinais) na parte de software e hardware (sensores como ESP32 e LoRa)
-- 💻 Desenvolvo landing pages, sites institucionais e dashboards
-- 📊 Trabalho com relatórios e análise de dados para empresas de transporte
+- 💻 Desenvolvo landing pages, sites institucionais, dashboards, chatbots e automações
+- 🚀 Desenvolvedor Full Stack com React, TypeScript, Node.js, Java e Spring Boot
 - 🌎 Falo português e inglês · 📍 São Luís, Maranhão
 
 ---
