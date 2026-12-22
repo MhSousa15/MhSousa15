@@ -34,5 +34,7 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| **YUNA** *(em desenvolvimento)* | Assistente pessoal com tarefas, notas e lembretes em PWA e Telegram, com XP, níveis e missão diária | Java · Spring Boot · React · TypeScript |
+| **Stockly** *(em desenvolvimento)* | Gestão de estoque com cadastro de produtos e aviso do saldo restante a cada saída | Java · Spring Boot · React · PostgreSQL |
 | **Controle Financeiro** | Dashboard de finanças pessoais com KPIs, gráficos e transações | React · TypeScript · Recharts |
 | **ML para leishmaniose canina** | Classificação com MLP e Stacking em pesquisa científica | Python · Machine Learning |
