@@ -2,9 +2,6 @@
 
 # Olá, eu sou o Márcio Sousa
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/m%C3%A1rcio-henrique-sousa-349340404)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:mhsousa.dev@gmail.com)
-
 </div>
 
 ---
@@ -21,10 +18,10 @@
 
 ## Tecnologias
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,java,spring,postgres,docker,git,python&perline=11" alt="Ícones: JavaScript, TypeScript, React, Node.js, Express, Java, Spring Boot, PostgreSQL, Docker, Git e Python" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,java,spring,postgres,docker,git,python&perline=10" alt="Ícones: JavaScript, TypeScript, React, Node.js, Java, Spring Boot, PostgreSQL, Docker, Git e Python" />
 
 **Front-end:** `JavaScript` · `TypeScript` · `React`<br>
-**Back-end:** `Node.js` · `Express` · `Java` · `Spring Boot` · `Python`<br>
+**Back-end:** `Node.js` · `Java` · `Spring Boot` · `Python`<br>
 **Banco e ferramentas:** `PostgreSQL` · `Docker` · `Git`<br>
 **Idiomas:** `Português (nativo)` · `Inglês`
 
