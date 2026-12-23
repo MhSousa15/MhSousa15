@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Márcio Sousa
+<img src="./banner.svg" alt="Márcio Sousa, Desenvolvedor Full Stack" width="100%" />
 
 </div>
 
